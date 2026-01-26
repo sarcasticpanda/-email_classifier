@@ -1,4 +1,4 @@
-# 📧 Email Classifier
+# 📧 Email Classifiers
 
 An intelligent AI-powered email organization system with a stunning 3D solar system interface. Built with React, FastAPI, and Machine Learning to automatically categorize and manage your emails.
 
