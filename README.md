@@ -4,7 +4,7 @@ An intelligent AI-powered email organization system with a stunning 3D solar sys
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.8+-green.svg)
-![React](https://img.shields.io/badge/react-18.2.0-blue.svg)
+![React](https://img.shields.io/badge/react-18.2.0-blue.svg)c\\
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## ✨ Features
